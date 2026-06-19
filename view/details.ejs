@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Details</title>
+</head>
+<body>
+    <h2>Details for @<%=a.user%> </h2>
+    <div class="post">
+            <h3>ID of post : <%=a.id%> </h3>
+            <p>Date of post : <%=a.date%></p>
+             <p>Caption:<%=a.caption%></p>
+
+             <img class="preview-img" 
+     src="<%= a.pic.startsWith('http') ? a.pic : '/' + a.pic %>" height="400" width="400"
+     alt="Current post photo">;
+             
+        </div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="/style/post.css">
+</head>
+<body>
+   
+   <div class="card">
+  <h1 class="logo">Instagram</h1>
+  <form method="post" action="/home/post" enctype="multipart/form-data">
+
+    <div class="field">
+      <label>Username</label>
+      <input type="text" placeholder="Enter your name" name="user">
+    </div>
+
+    <div class="field">
+      <label>Caption</label>
+      <textarea placeholder="Write a caption…" name="caption"></textarea>
+    </div>
+
+    <div class="field">
+      <label>Photo</label>
+      <label class="file-label">
+        <span>Choose a photo to upload</span>
+        <input type="file" name="pic">
+      </label>
+    </div>
+
+    <button>Share Post</button>
+    <div class="back"><a href="/home">← Back to feed</a></div>
+
+  </form>
+</div>
+</body>
+</html>

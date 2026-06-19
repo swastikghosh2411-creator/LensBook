@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomePage</title>
+    <link rel="stylesheet" href="/style/style.css">
+</head>
+<body>
+    <h1>LensBook</h1>
+    <h2>Share your thoughts</h2>
+
+    <% for (let a of arr){ %>
+        <div class="post">
+            <h2>@<%=a.user%></h2>
+            <img src="<%=a.pic%>">
+            <p><span>Caption: </span><%=a.caption%></p>
+            <div class="actions">
+                <a href="home/<%=a.id%>">View More</a>
+                <a href="home/<%=a.id%>/edit">Edit post</a>
+                <form method="POST" action="/home/<%= a.id %>?_method=DELETE">
+                    <button>Delete</button>
+                </form>
+            </div>
+        </div>
+    <% } %>
+
+    <a class="add-post" href="/home/post">+ Add new post</a>
+</body>
+</html>

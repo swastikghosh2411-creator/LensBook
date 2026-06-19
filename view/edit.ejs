@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="/style/edit.css">
+</head>
+<body>
+     <div class="card">
+        <div class="header">
+            <h2>Hi @<%= a.user %></h2>
+            <p>Edit your post</p>
+        </div>
+
+       <form method="POST" action="/home/<%= a.id %>?_method=PATCH" enctype="multipart/form-data">
+           <img class="preview-img" 
+     src="<%= a.pic.startsWith('http') ? a.pic : '/' + a.pic %>" 
+     alt="Current post photo">
+            <div class="field">
+                <label>Caption</label>
+                <textarea name="caption" placeholder="Write a caption…"><%= a.caption %></textarea>
+            </div>
+
+            <div class="field">
+                <label>Change photo</label>
+                <label class="file-label">
+                    <span>Choose a new photo</span>
+                    <input type="file" name="pic">
+                </label>
+            </div>
+
+            <button>Confirm</button>
+        </form>
+    </div>
+</body>
+</html>
